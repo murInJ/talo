@@ -4,7 +4,7 @@ Talo 是人和 Agent 共用的 Windows 桌面演示工作台。一张 HTML 页�
 
 ## 安装与更新
 
-面向 Windows x64。正式安装包以 [Releases](https://github.com/murInJ/talo/releases) 列出的附件为准。仓库中的版本说明也供发版前查阅。[v0.5.1 功能与发行说明](docs/releases/v0.5.1.md)
+面向 Windows x64。正式安装包以 [Releases](https://github.com/murInJ/talo/releases) 列出的附件为准。仓库中的版本说明也供发版前查阅。[v0.6.0 功能与发行说明](docs/releases/v0.6.0.md) · [v0.5.1](docs/releases/v0.5.1.md)
 
 | 在 Releases 看到的文件 | 怎么用 |
 |---|---|
@@ -12,7 +12,7 @@ Talo 是人和 Agent 共用的 Windows 桌面演示工作台。一张 HTML 页�
 | `latest.yml`、`.exe.blockmap` | 供 Talo 自动更新读取，手动安装只需 EXE。 |
 | `Talo.appinstaller` | 支持已签名 MSIX 的版本才会提供。下载并双击这份清单，Windows 会登记后续更新地址。 |
 
-Talo 从 GitHub 分发。v0.5.1 的 EXE 候选包尚无 Windows 发布者签名，首次安装时系统可能提示「未知发布者」。未签名的 MSIX 预览包用于内部测试。
+Talo 从 GitHub 分发。v0.6.0 的 EXE 安装包尚无 Windows 发布者签名，首次安装时系统可能提示「未知发布者」。未签名的 MSIX 预览包用于内部测试。
 
 ## 第一次使用
 
@@ -22,6 +22,13 @@ Talo 从 GitHub 分发。v0.5.1 的 EXE 候选包尚无 Windows 发布者签名�
 4. 与同机 Agent 一起工作时，将安装目录中的整个 `resources/skills/talo-player-agent/` 提供给助手。编辑时可按页交接，放映时可加入同一场观察和操作。Agent 正在控制放映时，演讲者按 Esc 可先接回控制。
 
 默认画布可编辑已有对象。从空白稿手工插入文字、图片和形状时，用启动参数 `--content-tools` 打开 Talo。遇到本机恢复稿，按标题和时间找到需要的一份，恢复后按 Ctrl＋S 选择保存位置。
+
+## 导出与分享
+
+打开文稿，选择「文件 → 导出」。三个入口均可在没有 Agent 的情况下使用。
+
+- **PowerPoint** 或 **WPS 演示**。开场和每个停留点各占一张幻灯片，可分别补写演讲者备注。请按最终使用的播放器选择入口。复杂转场采用局部视频，WPS 起播可能有等待。保留原始 `.talo` 文件以便继续编辑。
+- **HTML 网页包**。解压后打开 `index.html`，也可把解压目录的完整内容部署到 GitHub Pages。保留 `.nojekyll` 和 `assets`。页面属性决定点击和滚轮是否推进。发布前检查隐藏内容和素材。
 
 ## 反馈
 
