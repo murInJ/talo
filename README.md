@@ -4,7 +4,7 @@ Talo 是人和 Agent 共用的 Windows 桌面演示工作台。一张 HTML 页�
 
 ## 安装与更新
 
-面向 Windows x64。正式安装包以 [Releases](https://github.com/murInJ/talo/releases) 列出的附件为准。仓库中的版本说明也供发版前查阅。[v0.6.0 功能与发行说明](docs/releases/v0.6.0.md) · [v0.5.1](docs/releases/v0.5.1.md)
+面向 Windows x64。正式安装包以 [Releases](https://github.com/murInJ/talo/releases) 列出的附件为准。仓库中的版本说明也供发版前查阅。[v0.7.0 画面批注](docs/releases/v0.7.0.md) · [v0.6.0](docs/releases/v0.6.0.md) · [v0.5.1](docs/releases/v0.5.1.md)
 
 | 在 Releases 看到的文件 | 怎么用 |
 |---|---|
@@ -12,7 +12,7 @@ Talo 是人和 Agent 共用的 Windows 桌面演示工作台。一张 HTML 页�
 | `latest.yml`、`.exe.blockmap` | 供 Talo 自动更新读取，手动安装只需 EXE。 |
 | `Talo.appinstaller` | 支持已签名 MSIX 的版本才会提供。下载并双击这份清单，Windows 会登记后续更新地址。 |
 
-Talo 从 GitHub 分发。v0.6.0 的 EXE 安装包尚无 Windows 发布者签名，首次安装时系统可能提示「未知发布者」。未签名的 MSIX 预览包用于内部测试。
+Talo 从 GitHub 分发。v0.7.0 的 EXE 安装包尚无 Windows 发布者签名，首次安装时系统可能提示「未知发布者」。未签名的 MSIX 预览包用于内部测试。
 
 ## 第一次使用
 
@@ -22,6 +22,12 @@ Talo 从 GitHub 分发。v0.6.0 的 EXE 安装包尚无 Windows 发布者签名�
 4. 与同机 Agent 一起工作时，将安装目录中的整个 `resources/skills/talo-player-agent/` 提供给助手。编辑时可按页交接，放映时可加入同一场观察和操作。Agent 正在控制放映时，演讲者按 Esc 可先接回控制。
 
 默认画布可编辑已有对象。从空白稿手工插入文字、图片和形状时，用启动参数 `--content-tools` 打开 Talo。遇到本机恢复稿，按标题和时间找到需要的一份，恢复后按 Ctrl＋S 选择保存位置。
+
+## 画面批注
+
+预览时按 C 定格并框选，或右键对象添加批注。点右上角气泡汇总意见，点击卡片回到对应步骤或动画进度。你可以让 Agent 按批注改稿，试播后点勾解决，或从卡片右上角调整状态。
+
+批注、回复和现场缩略图随 `.talo` 保存，分享源文件前请检查内容。正常放映和导出不会显示批注。
 
 ## 导出与分享
 
